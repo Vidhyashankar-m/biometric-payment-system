@@ -1,0 +1,11 @@
+target/
+*.class
+.idea/
+.vscode/
+config.properties
+*.log
+.DS_Store
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local

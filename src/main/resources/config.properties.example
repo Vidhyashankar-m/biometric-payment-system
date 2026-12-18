@@ -1,0 +1,7 @@
+# Copy this file to config.properties in the same directory (src/main/resources/)
+# and replace the placeholder credentials with your local MySQL configuration.
+# Never commit config.properties to Git.
+
+db.url=jdbc:mysql://localhost:3306/biometric_payment_db
+db.username=root
+db.password=VIDHYASHANKAR!@#$%
